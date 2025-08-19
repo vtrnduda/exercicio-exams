@@ -1,0 +1,36 @@
+{
+  "name": "exercicio-exams",
+  "version": "1.0.0",
+  "description": "Sistema de avaliações desenvolvido em TypeScript para calcular notas baseadas em pesos e gabaritos",
+  "type": "module",
+  "main": "dist/exam.js",
+  "scripts": {
+    "build": "tsc",
+    "build:watch": "tsc --watch",
+    "dev": "tsx exam.print.ts",
+    "test": "tsx exam.test.ts",
+    "test:watch": "tsx --watch exam.test.ts",
+    "start": "node dist/exam.print.js",
+    "clean": "rm -rf dist",
+    "lint": "tsc --noEmit",
+    "example": "npm run dev"
+  },
+  "keywords": [
+    "typescript",
+    "exam",
+    "grading",
+    "education",
+    "assessment",
+    "academic"
+  ],
+  "author": "IFPB Student",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "tsx": "^4.0.0",
+    "@types/node": "^20.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
